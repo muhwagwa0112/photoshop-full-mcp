@@ -168,3 +168,9 @@ The importer prints a catalog definition and a SHA-256 evidence digest. It never
 - UXP token: Photoshop UXP secure storage
 
 Secrets and preview image data are never written to logs.
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`).
